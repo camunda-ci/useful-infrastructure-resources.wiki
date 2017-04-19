@@ -1,3 +1,5 @@
+# Kubernetes Operations
+
 ## Upgrading kubernetes version on GKE
 
 1. Discover available versions
@@ -14,3 +16,7 @@ gcloud container clusters upgrade ci3-dev --master
 ```
 gcloud container clusters upgrade ci3-dev --cluster-version=x.y.z
 ```
+
+### Resources
+
+- https://cloud.google.com/container-engine/docs/clusters/upgrade
