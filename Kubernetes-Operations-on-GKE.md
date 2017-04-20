@@ -20,3 +20,5 @@ gcloud container clusters upgrade ci3-dev --cluster-version=x.y.z
 ### Resources
 
 - https://cloud.google.com/container-engine/docs/clusters/upgrade
+- https://groups.google.com/forum/#!forum/gke-release-notes
+- https://cloud.google.com/container-engine/release-notes
